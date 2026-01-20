@@ -1,0 +1,1168 @@
+/* CSS Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Mobile-first base typography and colors - DEFAULT DARK MODE */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #e0e0e0;
+    background-color: #1a1a1a;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light mode styles - when dark-mode class is REMOVED */
+body:not(.dark-mode) {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+body:not(.dark-mode) header {
+    background-color: #2c3e50;
+}
+
+body:not(.dark-mode) section {
+    background-color: white;
+    color: #333;
+}
+
+body:not(.dark-mode) .project {
+    background-color: #ffffff;
+    border-color: #e0e0e0;
+}
+
+body:not(.dark-mode) #skills article {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+body:not(.dark-mode) #contact aside {
+    background-color: #f8f9fa;
+}
+
+body:not(.dark-mode) #contact input,
+body:not(.dark-mode) #contact textarea {
+    background-color: white;
+    border-color: #e0e0e0;
+    color: #333;
+}
+
+body:not(.dark-mode) #contact label {
+    color: #2c3e50;
+}
+
+body:not(.dark-mode) h2,
+body:not(.dark-mode) h3 {
+    color: #2c3e50;
+}
+
+body:not(.dark-mode) .project-content h3 {
+    color: #2c3e50;
+}
+
+body:not(.dark-mode) .project-content p,
+body:not(.dark-mode) .project-content li {
+    color: #555;
+}
+
+body:not(.dark-mode) footer {
+    background-color: #2c3e50;
+}
+
+/* Dark mode styles - DEFAULT (when dark-mode class is present) */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+body.dark-mode header {
+    background-color: #2d3748;
+}
+
+body.dark-mode section {
+    background-color: #2d3748;
+    color: #e0e0e0;
+}
+
+body.dark-mode .project {
+    background-color: #374151;
+    border-color: #4a5568;
+}
+
+body.dark-mode .project:hover {
+    border-color: #3498db;
+}
+
+body.dark-mode #skills article {
+    background-color: #374151;
+    color: #e0e0e0;
+}
+
+body.dark-mode #contact aside {
+    background-color: #374151;
+}
+
+body.dark-mode #contact input,
+body.dark-mode #contact textarea {
+    background-color: #374151;
+    border-color: #4a5568;
+    color: #e0e0e0;
+}
+
+body.dark-mode #contact input:focus,
+body.dark-mode #contact textarea:focus {
+    border-color: #3498db;
+}
+
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: #f7fafc;
+}
+
+body.dark-mode .project-content h3 {
+    color: #f7fafc;
+}
+
+body.dark-mode .project:hover .project-content h3 {
+    color: #3498db;
+}
+
+body.dark-mode .project-content p,
+body.dark-mode .project-content li {
+    color: #cbd5e0;
+}
+
+body.dark-mode footer {
+    background-color: #2d3748;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Typography scale - mobile first */
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #34495e;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* Links styling */
+a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #2980b9;
+}
+
+/* HEADER - Flexbox for mobile navigation */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Navigation uses flexbox - stacked on mobile */
+header nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+header nav h1 {
+    margin-bottom: 0;
+    font-size: 1.5rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #3498db 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: bold;
+}
+
+/* Navigation list - flexbox row even on mobile */
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Navigation list - flexbox row even on mobile */
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    padding: 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    width: 50px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.theme-toggle:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+.theme-toggle .sun-icon,
+.theme-toggle .moon-icon {
+    font-size: 1rem;
+    transition: opacity 0.3s ease;
+    position: absolute;
+}
+
+/* Default: Dark mode - show moon icon */
+.theme-toggle .sun-icon {
+    opacity: 0;
+}
+
+.theme-toggle .moon-icon {
+    opacity: 1;
+}
+
+/* Light mode styles - show sun icon when NOT in dark mode */
+body:not(.dark-mode) .theme-toggle .sun-icon {
+    opacity: 1;
+}
+
+body:not(.dark-mode) .theme-toggle .moon-icon {
+    opacity: 0;
+}
+
+header nav a {
+    font-weight: 500;
+    padding: 0.5rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #3498db 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-decoration: none;
+}
+
+header nav a:hover,
+header nav a.active {
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 50%, #667eea 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    transform: scale(1.05);
+}
+
+/* MAIN CONTENT - Grid container for sections */
+main {
+    /* Grid creates consistent spacing between sections */
+    display: grid;
+    gap: 3rem;
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HERO SECTION - Centered content with flexbox */
+#hero {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-size: 400% 400%;
+    color: white;
+    border-radius: 8px;
+    /* Flexbox for vertical centering */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 300px;
+    position: relative;
+    overflow: hidden;
+    animation: gradient 8s ease infinite;
+}
+
+#hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.1) 50%, transparent 70%);
+    animation: shimmer 3s infinite;
+    pointer-events: none;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-text {
+    text-align: center;
+}
+
+#hero h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    animation: fadeInUp 1s ease-out 0.3s both;
+    position: relative;
+    z-index: 1;
+}
+
+#hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    animation: fadeInUp 1s ease-out 0.5s both;
+    position: relative;
+    z-index: 1;
+}
+
+#hero a {
+    background-color: #3498db;
+    color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 25px;
+    font-weight: bold;
+    align-self: center;
+    transition: all 0.3s ease;
+    animation: scaleIn 0.8s ease-out 0.7s both;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+#hero a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+}
+
+#hero a:hover {
+    background-color: #2980b9;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(52, 152, 219, 0.3);
+}
+
+#hero a:hover::before {
+    left: 100%;
+}
+
+/* SECTIONS - Consistent spacing and background */
+section {
+    background-color: white;
+    padding: 2rem 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    position: relative;
+    animation: fadeInDown 0.8s ease-out;
+}
+
+/* Decorative underline for section headings */
+section h2::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(90deg, #3498db, #2980b9);
+    margin: 0.5rem auto;
+    border-radius: 2px;
+    animation: scaleIn 0.8s ease-out 0.2s both;
+}
+
+/* PROJECTS SECTION - Grid layout for project cards */
+#projects {
+    /* Grid creates responsive project cards */
+    display: grid;
+    gap: 2rem;
+}
+
+/* Individual project cards - flexbox for internal layout */
+.project {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #ffffff;
+    /* Flexbox for consistent card heights */
+    display: flex;
+    flex-direction: column;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+}
+
+.project::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(52, 152, 219, 0.1), transparent);
+    transition: left 0.6s ease;
+    z-index: 1;
+}
+
+.project:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    border-color: #3498db;
+}
+
+.project:hover::before {
+    left: 100%;
+}
+
+.project-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-content h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+    animation: fadeInLeft 0.6s ease-out;
+}
+
+.project:hover .project-content h3 {
+    color: #3498db;
+}
+
+.project-content p {
+    margin-bottom: 1rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.project-content ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+    flex-grow: 1; /* Takes available space */
+    animation: fadeInUp 0.6s ease-out 0.2s both;
+}
+
+.project-content li {
+    margin-bottom: 0.5rem;
+    transition: transform 0.2s ease;
+    color: #555;
+}
+
+.project:hover .project-content li {
+    transform: translateX(5px);
+}
+
+/* Project links - flexbox for button layout */
+.project-links {
+    display: flex;
+    gap: 1rem;
+    margin-top: auto; /* Pushes to bottom of flex container */
+    animation: fadeInUp 0.6s ease-out 0.4s both;
+}
+
+.project-links a {
+    background-color: #3498db;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    flex: 1; /* Equal width buttons */
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-links a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.4s ease;
+}
+
+.project-links a:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+.project-links a:hover::before {
+    left: 100%;
+}
+
+/* SKILLS SECTION - Grid layout for skill categories */
+#skills {
+    /* Grid creates responsive skill columns */
+    display: grid;
+    gap: 1.5rem;
+}
+
+#skills article {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+#skills article::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #3498db, #2980b9);
+    transition: width 0.3s ease;
+}
+
+#skills article:hover {
+    transform: translateX(10px);
+    box-shadow: 0 5px 20px rgba(52, 152, 219, 0.2);
+    background-color: #ffffff;
+}
+
+#skills article:hover::before {
+    width: 8px;
+}
+
+#skills h3 {
+    margin-bottom: 1rem;
+    color: #2c3e50;
+    transition: color 0.3s ease;
+    animation: fadeInRight 0.6s ease-out;
+}
+
+#skills article:hover h3 {
+    color: #3498db;
+}
+
+#skills ul {
+    list-style: none;
+    animation: fadeInUp 0.6s ease-out 0.2s both;
+}
+
+#skills li {
+    padding: 0.3rem 0;
+    position: relative;
+    padding-left: 1.5rem;
+    transition: all 0.2s ease;
+    opacity: 0;
+    animation: fadeInLeft 0.4s ease-out forwards;
+}
+
+#skills li:nth-child(1) { animation-delay: 0.1s; }
+#skills li:nth-child(2) { animation-delay: 0.2s; }
+#skills li:nth-child(3) { animation-delay: 0.3s; }
+#skills li:nth-child(4) { animation-delay: 0.4s; }
+
+#skills article:hover li {
+    transform: translateX(5px);
+}
+
+/* Custom bullet points for skills */
+#skills li::before {
+    content: '▸';
+    color: #3498db;
+    position: absolute;
+    left: 0;
+    transition: all 0.3s ease;
+}
+
+#skills article:hover li::before {
+    color: #2980b9;
+    transform: scale(1.2);
+}
+
+/* CONTACT SECTION - Form layout with flexbox */
+#contact form {
+    /* Grid for form layout - mobile first single column */
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+#contact form div {
+    /* Flexbox for label/input pairs */
+    display: flex;
+    flex-direction: column;
+}
+
+#contact label {
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Dark mode: White labels in contact form */
+body.dark-mode #contact label {
+    color: #ffffff;
+}
+
+#contact input,
+#contact textarea {
+    padding: 0.8rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+    transform: translateY(-2px);
+}
+
+#contact button {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+#contact button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+#contact button:hover {
+    background: linear-gradient(135deg, #2980b9, #1f5f8b);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(52, 152, 219, 0.3);
+}
+
+#contact button:hover::before {
+    left: 100%;
+}
+
+#contact button:active {
+    transform: translateY(-1px);
+}
+
+/* Loading state animation */
+#contact button.loading {
+    animation: pulse 1.5s infinite;
+}
+
+/* Contact aside - alternative contact methods */
+#contact aside {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+    transition: all 0.3s ease;
+    animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+#contact aside:hover {
+    background-color: #ffffff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+
+#contact aside ul {
+    list-style: none;
+}
+
+#contact aside li {
+    margin-bottom: 0.5rem;
+    padding: 0.5rem 0;
+    transition: transform 0.2s ease;
+}
+
+#contact aside:hover li {
+    transform: translateX(5px);
+}
+
+#contact aside a {
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+#contact aside a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #3498db, #2980b9);
+    transition: width 0.3s ease;
+}
+
+#contact aside a:hover::after {
+    width: 100%;
+}
+
+/* FOOTER - Flexbox for layout */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 1rem;
+    text-align: center;
+    /* Flexbox for footer content */
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0;
+    opacity: 0.8;
+}
+
+footer nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    list-style: none;
+    flex-wrap: wrap;
+    margin: 0;
+}
+
+footer nav a {
+    color: white;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+    font-size: 0.85rem;
+}
+
+footer nav a:hover {
+    opacity: 1;
+}
+
+/* TABLET STYLES - 768px and up */
+@media (min-width: 768px) {
+    /* Header navigation - horizontal layout */
+    header nav {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .nav-right {
+        flex-direction: row;
+        gap: 2rem;
+    }
+    
+    /* Hero section - centered layout */
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+        align-items: center;
+    }
+    
+    .hero-text {
+        text-align: center;
+    }
+    
+    /* Larger typography for tablets */
+    h1 {
+        font-size: 2.2rem;
+    }
+    
+    #hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    #hero {
+        min-height: 400px;
+    }
+    
+    /* Projects grid - 2 columns on tablet */
+    #projects {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    
+    /* Skills grid - 2 columns on tablet */
+    #skills {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Contact form - 2 column layout for some fields */
+    #contact form {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+            "name email"
+            "subject subject"
+            "message message"
+            "button button";
+    }
+    
+    #contact form div:nth-child(1) { grid-area: name; }
+    #contact form div:nth-child(2) { grid-area: email; }
+    #contact form div:nth-child(3) { grid-area: subject; }
+    #contact form div:nth-child(4) { grid-area: message; }
+    #contact form button { grid-area: button; }
+}
+
+/* DESKTOP STYLES - 1024px and up */
+@media (min-width: 1024px) {
+    /* Larger spacing for desktop */
+    main {
+        padding: 3rem 2rem;
+        gap: 4rem;
+    }
+    
+    /* Hero section - larger on desktop */
+    #hero {
+        min-height: 500px;
+    }
+    
+    #hero h1 {
+        font-size: 3rem;
+    }
+    
+    #hero p {
+        font-size: 1.3rem;
+    }
+    
+    /* Skills grid - 4 columns on desktop */
+    #skills {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    /* Projects can be 3 columns on very wide screens */
+    #projects {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    }
+    
+    /* Footer - horizontal layout */
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.8rem 2rem;
+    }
+}
+
+/* LARGE DESKTOP - 1200px and up */
+@media (min-width: 1200px) {
+    /* Even larger typography for large screens */
+    #hero h1 {
+        font-size: 3.5rem;
+    }
+    
+    /* Maximum 3 project columns for readability */
+    #projects {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ========================================
+   ANIMATIONS FOR STATUS MESSAGES
+   ======================================== */
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideOut {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+/* ========================================
+   HERO SECTION ANIMATIONS
+   ======================================== */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200px 0;
+    }
+    100% {
+        background-position: calc(200px + 100%) 0;
+    }
+}
+
+@keyframes typewriter {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    from, to {
+        border-color: transparent;
+    }
+    50% {
+        border-color: white;
+    }
+}
+
+/* ========================================
+   SCROLL REVEAL ANIMATIONS
+   ======================================== */
+
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease-out;
+}
+
+.animate-on-scroll.animate-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.animate-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: all 0.8s ease-out;
+}
+
+.animate-left.animate-in {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.animate-right {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: all 0.8s ease-out;
+}
+
+.animate-right.animate-in {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.animate-scale {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.6s ease-out;
+}
+
+.animate-scale.animate-in {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Status message base styles */
+.status-message {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    position: relative;
+    overflow: hidden;
+}
+
+.status-message::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 4px;
+    background-color: currentColor;
+    opacity: 0.3;
+}
