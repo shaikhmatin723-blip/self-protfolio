@@ -9,11 +9,11 @@ const mongoose = require('mongoose');
 const connectDB = async () => {
     try {
         // Get MongoDB connection string from environment variables
-        const mongoURI = process.env.MONGODB_URI;
+        const mongoURI = process.env.DATABASE_URL;
         
         // Check if connection string exists
         if (!mongoURI) {
-            throw new Error('MONGODB_URI environment variable is not defined');
+            throw new Error('DATABASE_URL environment variable is not defined');
         }
         
         console.log('🔄 Connecting to MongoDB Atlas...');
